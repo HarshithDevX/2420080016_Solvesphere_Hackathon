@@ -1,0 +1,1 @@
+"""EcoConnect backend application package."""
